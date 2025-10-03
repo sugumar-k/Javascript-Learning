@@ -1,0 +1,19 @@
+
+
+// is used to comment a single line of statements.
+
+/*
+  used for for commenting multiple Lines of Statemets.
+  
+*/
+
+//Comments are used for Readablity and stopping a stament from executing.
+
+
+/*variables and Assignments: */
+
+let a=0;
+var b=1;
+const c=0;
+
+//abo
